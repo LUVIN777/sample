@@ -1,2 +1,3 @@
 hi this is my new repository
 today is thursday
+this is my 3rd day
